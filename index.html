@@ -1,0 +1,790 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PulsePro | Ingeniería &amp; Obras Civiles</title>
+    <meta name="description" content="PulsePro Ingeniería Industrial: obras civiles, piping, acero inoxidable, estructuras metálicas, eléctrica, ingeniería y mantenimiento para plantas industriales en Argentina.">
+    <meta name="theme-color" content="#1d0a5b">
+
+    <!-- DOMINIO: si la página se publica en otro dominio, cambiarlo acá, en og:url, og:image, en los datos estructurados, robots.txt y sitemap.xml -->
+    <link rel="canonical" href="https://pulsepro.com.ar/">
+
+    <!-- Open Graph (vista previa al compartir el link por WhatsApp, LinkedIn, etc.) -->
+    <meta property="og:title" content="PulsePro | Ingeniería &amp; Obras Civiles">
+    <meta property="og:description" content="Obras, ingeniería y equipamiento industrial: un solo proveedor para intervenir en tu planta.">
+    <meta property="og:image" content="https://pulsepro.com.ar/img/equipo/equipo-1.jpg">
+    <meta property="og:url" content="https://pulsepro.com.ar/">
+    <meta property="og:type" content="website">
+    <meta property="og:locale" content="es_AR">
+
+    <link rel="icon" href="img/logo.webp" type="image/webp">
+
+    <!-- Datos estructurados: le dicen a Google quién es la empresa -->
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "Organization",
+        "name": "PulsePro Ingeniería Industrial",
+        "url": "https://pulsepro.com.ar/",
+        "logo": "https://pulsepro.com.ar/img/logo.webp",
+        "description": "Obras civiles, piping, acero inoxidable, estructuras metálicas, ingeniería y mantenimiento para plantas industriales.",
+        "telephone": "+54 11 6855-3410",
+        "email": "comercial@pulseprosrl.com",
+        "areaServed": "AR",
+        "address": [
+            { "@type": "PostalAddress", "streetAddress": "Jorge Luis Borges 2123", "postalCode": "C1425", "addressLocality": "Ciudad Autónoma de Buenos Aires", "addressCountry": "AR" },
+            { "@type": "PostalAddress", "addressLocality": "Comodoro Rivadavia", "addressRegion": "Chubut", "addressCountry": "AR" },
+            { "@type": "PostalAddress", "addressLocality": "Neuquén", "addressRegion": "Neuquén", "addressCountry": "AR" }
+        ],
+        "sameAs": [
+            "https://www.linkedin.com/company/pulsepro-ingenier%C3%ADa/",
+            "https://www.instagram.com/pulseproing"
+        ]
+    }
+    </script>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <!-- Imagen fija de la portada: se pide primero para que se vea enseguida -->
+    <link rel="preload" as="image" href="video/hero-poster.webp" fetchpriority="high">
+
+    <!-- Tipografías e íconos se cargan sin frenar el dibujado de la página -->
+    <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Oswald:wght@400;500;600;700&family=Roboto:wght@400;500;700&display=swap" onload="this.onload=null;this.rel='stylesheet'">
+    <link rel="preload" as="style" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" onload="this.onload=null;this.rel='stylesheet'">
+    <noscript>
+        <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Oswald:wght@400;500;600;700&family=Roboto:wght@400;500;700&display=swap">
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+    </noscript>
+    <link rel="preconnect" href="https://cdnjs.cloudflare.com" crossorigin>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body data-bs-spy="scroll" data-bs-target="#menu" data-bs-offset="90" tabindex="0">
+
+<!--
+    SECCIONES OCULTAS
+    Las secciones con el atributo "hidden" están armadas pero no se muestran
+    hasta tener la información real. Para mostrar una: completar su contenido
+    y borrar la palabra "hidden" de su etiqueta. Los links del menú y del
+    footer que apuntan a esa sección aparecen solos.
+-->
+
+<!-- Cabecera fija: barra superior + menú (se mantienen al bajar) -->
+<div class="cabecera">
+
+<!-- Barra superior -->
+<div class="topbar d-none d-md-block">
+    <div class="container d-flex justify-content-between align-items-center gap-3">
+        <div class="d-flex align-items-center gap-4">
+            <!-- Teléfono principal; al pasar el mouse muestra los alternativos -->
+            <span class="telefono">
+                <a href="tel:+541168553410"><i class="fa-solid fa-phone"></i> (11) 6855-3410</a>
+                <button type="button" class="telefono-mas" aria-expanded="false" aria-label="Ver número alternativo"><i class="fa-solid fa-chevron-down"></i></button>
+                <!-- Para agregar más números alternativos, copiar la línea del <a> -->
+                <span class="telefono-lista">
+                    <span class="telefono-lista-titulo">Número alternativo</span>
+                    <a href="tel:+541167463377">(11) 6746-3377</a>
+                </span>
+            </span>
+            <a href="mailto:ingenieria@pulseprosrl.com"><i class="fa-regular fa-envelope"></i> ingenieria@pulseprosrl.com</a>
+        </div>
+        <div class="d-flex gap-3">
+            <a href="https://wa.me/541168553410?text=Hola%2C%20quisiera%20hacer%20una%20consulta." target="_blank" rel="noopener" aria-label="WhatsApp"><i class="fa-brands fa-whatsapp"></i></a>
+            <a href="https://www.linkedin.com/company/pulsepro-ingenier%C3%ADa/posts/" target="_blank" rel="noopener" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+            <a href="https://www.instagram.com/pulseproing" target="_blank" rel="noopener" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+        </div>
+    </div>
+</div>
+
+<!-- Navbar -->
+<header class="navbar navbar-expand-lg navbar-dark header">
+    <div class="container">
+        <a href="#inicio" class="navbar-brand">
+            <img src="img/logo.webp" alt="PulsePro Ingeniería Industrial" class="logo" width="186" height="48">
+        </a>
+
+        <!-- WhatsApp: solo en celular, al lado del botón del menú (en computadora está en la barra de arriba) -->
+        <a href="https://wa.me/541168553410?text=Hola%2C%20quisiera%20hacer%20una%20consulta." class="nav-whatsapp d-lg-none ms-auto me-2" target="_blank" rel="noopener" aria-label="Escribinos por WhatsApp"><i class="fa-brands fa-whatsapp"></i></a>
+
+        <button class="navbar-toggler border-0" type="button" data-bs-toggle="collapse" data-bs-target="#menu" aria-controls="menu" aria-expanded="false" aria-label="Abrir menú">
+            <i class="fa-solid fa-bars"></i>
+        </button>
+
+        <nav class="collapse navbar-collapse" id="menu">
+            <ul class="navbar-nav ms-auto gap-lg-4">
+                <li class="nav-item"><a class="nav-link" href="#inicio">Inicio</a></li>
+                <li class="nav-item"><a class="nav-link" href="#nosotros">Nosotros</a></li>
+                <li class="nav-item"><a class="nav-link" href="#servicios">Servicios</a></li>
+                <li class="nav-item"><a class="nav-link" href="#obras">Obras</a></li>
+                <li class="nav-item"><a class="nav-link" href="#contacto">Contacto</a></li>
+                <li class="nav-item nav-cta"><a class="boton boton-chico" href="#contacto">Cotizar</a></li>
+            </ul>
+        </nav>
+    </div>
+</header>
+
+</div>
+
+<main>
+
+<!-- Inicio -->
+<section id="inicio" class="hero">
+    <!-- Video de fondo: siempre en silencio, sin controles. El JS elige 1080p, 720p o 480p según la pantalla y la conexión -->
+    <video class="hero-video" id="hero-video" muted loop playsinline autoplay preload="auto"
+           poster="video/hero-poster.webp" aria-hidden="true" tabindex="-1"
+           disablepictureinpicture disableremoteplayback
+           data-src-grande="video/hero-1080.mp4" data-src-chico="video/hero-720.mp4" data-src-minimo="video/hero-480.mp4"></video>
+    <div class="hero-overlay"></div>
+
+    <div class="container hero-contenido">
+        <p class="etiqueta"><i class="fa-solid fa-location-dot"></i> Alcance en toda la Argentina</p>
+        <h1>Ingeniería y obras industriales</h1>
+        <p>Obras civiles, piping, montajes, fabricación en acero inoxidable y mantenimiento para plantas industriales. Un solo proveedor, del relevamiento a la puesta en marcha.</p>
+        <div class="d-flex flex-wrap gap-3">
+            <a href="#contacto" class="boton">Solicitar cotización</a>
+            <a href="#obras" class="boton boton-borde">Ver obras realizadas</a>
+        </div>
+    </div>
+</section>
+
+<!-- Números (datos confirmados por PulsePro) -->
+<section id="numeros" class="numeros">
+    <div class="container">
+        <div class="row g-4 text-center">
+            <div class="col-6 col-lg-3">
+                <p class="numero">+<span class="contar" data-hasta="20">0</span></p>
+                <p class="numero-texto">Años de trayectoria</p>
+            </div>
+            <div class="col-6 col-lg-3">
+                <p class="numero">+<span class="contar" data-hasta="500">0</span></p>
+                <p class="numero-texto">Obras realizadas</p>
+            </div>
+            <div class="col-6 col-lg-3">
+                <p class="numero">+<span class="contar" data-hasta="60">0</span></p>
+                <p class="numero-texto">Empleados directos e indirectos</p>
+            </div>
+            <div class="col-6 col-lg-3">
+                <p class="numero"><span class="contar" data-hasta="3">0</span></p>
+                <p class="numero-texto">Sedes en el país</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Nosotros -->
+<section id="nosotros" class="seccion seccion-blanca">
+    <div class="container">
+        <div class="row g-4 g-lg-5 align-items-center">
+            <div class="col-lg-6">
+                <p class="etiqueta">Quiénes somos</p>
+                <h2>Ingeniería y ejecución bajo un mismo techo</h2>
+                <p>PulsePro Ingeniería Industrial acompaña a plantas y sectores productivos en todo el ciclo de sus instalaciones: relevamos, diseñamos, fabricamos, montamos y mantenemos, con equipos propios y un responsable a cargo de cada obra.</p>
+
+                <ul class="lista-valores">
+                    <li><i class="fa-solid fa-helmet-safety"></i><div><strong>Personal propio y equipado</strong><span>Cuadrillas con elementos de protección y los protocolos de seguridad de cada establecimiento.</span></div></li>
+                    <li><i class="fa-solid fa-user-tie"></i><div><strong>Un responsable por obra</strong><span>Seguimiento y comunicación directa con el cliente de principio a fin.</span></div></li>
+                    <li><i class="fa-solid fa-map-location-dot"></i><div><strong>Alcance en toda la Argentina</strong><span>Sedes en Buenos Aires, Comodoro Rivadavia y Neuquén.</span></div></li>
+                </ul>
+
+                <!-- Certificaciones (OCULTO: completar y borrar "hidden") -->
+                <div class="certificaciones" hidden>
+                    <h3 class="mt-4">Certificaciones</h3>
+                    <ul class="lista-certificaciones">
+                        <li><i class="fa-solid fa-award"></i> ISO 9001 · Gestión de calidad</li>
+                        <li><i class="fa-solid fa-leaf"></i> ISO 14001 · Gestión ambiental</li>
+                        <li><i class="fa-solid fa-helmet-safety"></i> ISO 45001 · Seguridad y salud ocupacional</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="col-lg-6">
+                <div class="mosaico-equipo">
+                    <img src="img/equipo/equipo-1-400.webp" srcset="img/equipo/equipo-1-400.webp 400w, img/equipo/equipo-1.webp 800w" sizes="(min-width: 992px) 340px, 55vw" alt="Cuadrilla de PulsePro hormigonando una vereda en planta" class="mosaico-grande" loading="lazy" width="600" height="800">
+                    <img src="img/equipo/equipo-2-300.webp" srcset="img/equipo/equipo-2-300.webp 300w, img/equipo/equipo-2.webp 600w" sizes="(min-width: 992px) 250px, 45vw" alt="Personal de PulsePro con mamelucos y cascos en obra" loading="lazy">
+                    <img src="img/equipo/equipo-3-300.webp" srcset="img/equipo/equipo-3-300.webp 300w, img/equipo/equipo-3.webp 600w" sizes="(min-width: 992px) 250px, 45vw" alt="Operario de PulsePro terminando un canal de hormigón" loading="lazy">
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Industrias -->
+<section id="industrias" class="industrias">
+    <div class="container">
+        <p class="industrias-titulo">Trabajamos con empresas líderes de la industria</p>
+        <ul class="lista-industrias">
+            <li><i class="fa-solid fa-cow"></i> Láctea</li>
+            <li><i class="fa-solid fa-wheat-awn"></i> Alimenticia</li>
+            <li><i class="fa-solid fa-flask"></i> Química</li>
+            <li><i class="fa-solid fa-oil-well"></i> Oil &amp; Gas</li>
+        </ul>
+    </div>
+</section>
+
+<!-- Servicios -->
+<section id="servicios" class="seccion">
+    <div class="container">
+        <p class="etiqueta">Nuestros servicios</p>
+        <h2>Obras, ingeniería y equipamiento industrial</h2>
+        <p class="bajada">Un solo proveedor para intervenir en tu planta: desde la obra civil y las cañerías hasta los equipos, las estructuras y el mantenimiento.</p>
+
+        <div class="row g-4">
+            <div class="col-md-6 col-xl-3">
+                <article class="servicio">
+                    <img src="img/servicios/obras-civiles-400.webp" srcset="img/servicios/obras-civiles-400.webp 400w, img/servicios/obras-civiles.webp 600w" sizes="(min-width: 1200px) 290px, (min-width: 768px) 50vw, 100vw" alt="Cuadrilla de PulsePro hormigonando una platea" loading="lazy">
+                    <div class="servicio-texto">
+                        <span class="servicio-numero">01</span>
+                        <h3>Obras civiles industriales</h3>
+                        <p>Construcción, ampliación y adecuación de infraestructura industrial. Pavimentos, plateas, fundaciones y bases para equipos, movimientos de suelo, cámaras, canalizaciones, desagües y obras complementarias en plantas y sectores productivos.</p>
+                    </div>
+                </article>
+            </div>
+            <div class="col-md-6 col-xl-3">
+                <article class="servicio">
+                    <img src="img/servicios/piping-400.webp" srcset="img/servicios/piping-400.webp 400w, img/servicios/piping.webp 514w" sizes="(min-width: 1200px) 290px, (min-width: 768px) 50vw, 100vw" alt="Red de aire comprimido montada por PulsePro" loading="lazy">
+                    <div class="servicio-texto">
+                        <span class="servicio-numero">02</span>
+                        <h3>Piping y cañerías industriales</h3>
+                        <p>Fabricación, montaje y modificación de cañerías de proceso y servicios. Redes para agua, aire comprimido, vapor y productos químicos, seleccionando materiales y métodos de unión según las condiciones de operación. Aislación térmica y adecuación de instalaciones existentes.</p>
+                    </div>
+                </article>
+            </div>
+            <div class="col-md-6 col-xl-3">
+                <article class="servicio">
+                    <img src="img/servicios/inoxidable-400.webp" srcset="img/servicios/inoxidable-400.webp 400w, img/servicios/inoxidable.webp 600w" sizes="(min-width: 1200px) 290px, (min-width: 768px) 50vw, 100vw" alt="Equipo de proceso en acero inoxidable fabricado por PulsePro" loading="lazy">
+                    <div class="servicio-texto">
+                        <span class="servicio-numero">03</span>
+                        <h3>Acero inoxidable y equipos de proceso</h3>
+                        <p>Diseño y fabricación de tanques, recipientes, skids, filtros y conjuntos a medida. Instalaciones sanitarias, soldadura TIG y trabajos en acero inoxidable para procesos industriales, con terminaciones acordes a cada aplicación.</p>
+                    </div>
+                </article>
+            </div>
+            <div class="col-md-6 col-xl-3">
+                <article class="servicio">
+                    <img src="img/servicios/estructuras-400.webp" srcset="img/servicios/estructuras-400.webp 400w, img/servicios/estructuras.webp 600w" sizes="(min-width: 1200px) 290px, (min-width: 768px) 50vw, 100vw" alt="Plataforma metálica con barandas y escaleras" loading="lazy">
+                    <div class="servicio-texto">
+                        <span class="servicio-numero">04</span>
+                        <h3>Estructuras metálicas y montajes</h3>
+                        <p>Fabricación y montaje de estructuras, plataformas, pasarelas, escaleras, soportes y cubiertas. Instalación y reubicación de equipos y líneas productivas, integrando los trabajos metalúrgicos, civiles y de cañerías necesarios.</p>
+                    </div>
+                </article>
+            </div>
+            <div class="col-md-6 col-xl-3">
+                <article class="servicio">
+                    <img src="img/servicios/ingenieria-400.webp" srcset="img/servicios/ingenieria-400.webp 400w, img/servicios/ingenieria.webp 600w" sizes="(min-width: 1200px) 290px, (min-width: 768px) 50vw, 100vw" alt="Modelo 3D de una plataforma diseñada por PulsePro" loading="lazy">
+                    <div class="servicio-texto">
+                        <span class="servicio-numero">05</span>
+                        <h3>Ingeniería y desarrollo de proyectos</h3>
+                        <p>Relevamientos, ingeniería básica y de detalle, elaboración de planos, especificaciones y documentación técnica. Planificación y coordinación de proyectos, desde la definición de la solución hasta su ejecución y puesta en marcha.</p>
+                    </div>
+                </article>
+            </div>
+            <div class="col-md-6 col-xl-3">
+                <article class="servicio">
+                    <img src="img/servicios/mantenimiento-400.webp" srcset="img/servicios/mantenimiento-400.webp 400w, img/servicios/mantenimiento.webp 494w" sizes="(min-width: 1200px) 290px, (min-width: 768px) 50vw, 100vw" alt="Personal de PulsePro trabajando en altura en planta" loading="lazy">
+                    <div class="servicio-texto">
+                        <span class="servicio-numero">06</span>
+                        <h3>Mantenimiento y adecuaciones de planta</h3>
+                        <p>Mantenimiento preventivo y correctivo de instalaciones y equipos industriales. Reparaciones, reemplazo de componentes, mejoras operativas e intervenciones programadas durante paradas de planta.</p>
+                    </div>
+                </article>
+            </div>
+            <div class="col-md-6 col-xl-3">
+                <article class="servicio">
+                    <img src="img/servicios/bombas-400.webp" srcset="img/servicios/bombas-400.webp 400w, img/servicios/bombas.webp 450w" sizes="(min-width: 1200px) 290px, (min-width: 768px) 50vw, 100vw" alt="Skid con bombas e instrumentación" loading="lazy">
+                    <div class="servicio-texto">
+                        <span class="servicio-numero">07</span>
+                        <h3>Bombas y equipos industriales</h3>
+                        <p>Selección, provisión, instalación y puesta en marcha de bombas y equipos para transferencia, dosificación y manejo de fluidos. Diagnóstico, reparación y adecuación de sistemas según las necesidades del proceso.</p>
+                    </div>
+                </article>
+            </div>
+            <div class="col-md-6 col-xl-3">
+                <article class="servicio">
+                    <img src="img/servicios/electrica-400.webp" srcset="img/servicios/electrica-400.webp 400w, img/servicios/electrica.webp 600w" sizes="(min-width: 1200px) 290px, (min-width: 768px) 50vw, 100vw" alt="Tablero eléctrico armado por PulsePro" loading="lazy">
+                    <div class="servicio-texto">
+                        <span class="servicio-numero">08</span>
+                        <h3>Eléctrica y tableros</h3>
+                        <p>Proyectos eléctricos llave en mano: diseño, armado y montaje de tableros, acondicionamiento de tableros y salas de control, tendido de cables y montajes electromecánicos en instalaciones trifásicas y monofásicas.</p>
+                    </div>
+                </article>
+            </div>
+            <div class="col-12">
+                <div class="servicio-cta">
+                    <i class="fa-solid fa-comments"></i>
+                    <div class="servicio-cta-texto">
+                        <h3>¿Tenés un proyecto?</h3>
+                        <p>Contanos qué necesitás y te preparamos una propuesta técnica y económica a medida.</p>
+                    </div>
+                    <a href="#contacto" class="boton boton-borde">Pedir cotización</a>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Cómo trabajamos -->
+<section id="proceso" class="seccion seccion-blanca">
+    <div class="container">
+        <p class="etiqueta">Cómo trabajamos</p>
+        <h2>Un responsable, un plan y una obra en orden</h2>
+
+        <ol class="row row-cols-1 row-cols-sm-2 row-cols-lg-5 g-4 pasos">
+            <li class="col">
+                <div class="paso">
+                    <span class="paso-numero">01</span>
+                    <i class="fa-solid fa-clipboard-list"></i>
+                    <h3>Relevamiento y alcance</h3>
+                    <p>Analizamos las necesidades de cada planta y las condiciones de intervención para desarrollar una propuesta técnica y económica clara.</p>
+                </div>
+            </li>
+            <li class="col">
+                <div class="paso">
+                    <span class="paso-numero">02</span>
+                    <i class="fa-solid fa-calendar-check"></i>
+                    <h3>Planificación y coordinación</h3>
+                    <p>Organizamos las tareas, los recursos y el cronograma junto con el cliente, contemplando accesos, interferencias y necesidades de producción.</p>
+                </div>
+            </li>
+            <li class="col">
+                <div class="paso">
+                    <span class="paso-numero">03</span>
+                    <i class="fa-solid fa-helmet-safety"></i>
+                    <h3>Ejecución y seguridad</h3>
+                    <p>Coordinamos personal, materiales y equipos, cumpliendo los requisitos de seguridad e higiene de cada establecimiento y manteniendo el orden en los sectores intervenidos.</p>
+                </div>
+            </li>
+            <li class="col">
+                <div class="paso">
+                    <span class="paso-numero">04</span>
+                    <i class="fa-solid fa-comments"></i>
+                    <h3>Seguimiento y comunicación</h3>
+                    <p>Informamos los avances y coordinamos las decisiones durante la obra, con un responsable de seguimiento y comunicación directa con el cliente.</p>
+                </div>
+            </li>
+            <li class="col">
+                <div class="paso">
+                    <span class="paso-numero">05</span>
+                    <i class="fa-solid fa-clipboard-check"></i>
+                    <h3>Verificación y entrega</h3>
+                    <p>Verificamos los trabajos y realizamos las pruebas que correspondan al alcance, junto con la limpieza del sector y la entrega de la documentación acordada.</p>
+                </div>
+            </li>
+        </ol>
+    </div>
+</section>
+
+<!-- Obras realizadas (generada desde obras.json: fotos en orden de ejecución, con su leyenda) -->
+<section id="obras" class="seccion">
+    <div class="container">
+        <p class="etiqueta">Obras realizadas</p>
+        <h2>Algunos de nuestros trabajos</h2>
+
+        <div class="filtros" role="group" aria-label="Filtrar obras">
+            <button type="button" class="filtro activo" data-filtro="todas">Todas</button>
+            <button type="button" class="filtro" data-filtro="civil">Obras civiles</button>
+            <button type="button" class="filtro" data-filtro="piping">Piping</button>
+            <button type="button" class="filtro" data-filtro="fabricacion">Fabricación y equipos</button>
+        </div>
+
+        <div class="row g-4 grilla-obras">
+            <div class="col-md-6 col-lg-4" data-categoria="civil">
+                <button type="button" class="obra" data-titulo="Estacionamiento y pavimento para alto tránsito de camiones" data-pasos="true"
+                        data-fotos="img/obras/estacionamiento-1.webp,img/obras/estacionamiento-2.webp,img/obras/estacionamiento-3.webp,img/obras/estacionamiento-4.webp,img/obras/estacionamiento-5.webp,img/obras/estacionamiento-6.webp,img/obras/estacionamiento-7.webp"
+                        data-textos="Preparación del terreno, film y malla de refuerzo|Encofrado y armado de la malla|Hormigonado con camión mixer|Distribución y reglado del hormigón|Demarcación de los lugares de estacionamiento|Estacionamiento terminado|Ampliación de pavimento terminada">
+                    <span class="obra-foto">
+                        <img src="img/obras/estacionamiento-portada.webp" alt="Estacionamiento y pavimento para alto tránsito de camiones" loading="lazy">
+                        <span class="obra-ver"><i class="fa-regular fa-images"></i> Ver paso a paso (7)</span>
+                    </span>
+                    <span class="obra-texto">
+                        <span class="obra-etiqueta">Obra civil</span>
+                        <span class="obra-titulo">Estacionamiento y pavimento para alto tránsito de camiones</span>
+                        <span class="obra-descripcion">Movimiento de suelo, malla, hormigonado y demarcación de un estacionamiento y ampliación de pavimento dentro de una planta industrial.</span>
+                    </span>
+                </button>
+            </div>
+            <div class="col-md-6 col-lg-4" data-categoria="civil">
+                <button type="button" class="obra" data-titulo="100 m² de vereda en 2 días" data-pasos="true"
+                        data-fotos="img/obras/vereda-1.webp,img/obras/vereda-2.webp,img/obras/vereda-3.webp,img/obras/vereda-4.webp,img/obras/vereda-5.webp,img/obras/vereda-6.webp"
+                        data-textos="Encofrado y colocación de film|Armado de la malla de refuerzo|Volcado del hormigón desde el mixer|Reglado del hormigón|Alisado y terminación|Vereda terminada">
+                    <span class="obra-foto">
+                        <img src="img/obras/vereda-portada.webp" alt="100 m² de vereda en 2 días" loading="lazy">
+                        <span class="obra-ver"><i class="fa-regular fa-images"></i> Ver paso a paso (6)</span>
+                    </span>
+                    <span class="obra-texto">
+                        <span class="obra-etiqueta">Obra civil</span>
+                        <span class="obra-titulo">100 m² de vereda en 2 días</span>
+                        <span class="obra-descripcion">Encofrado, malla y hormigonado de una vereda perimetral en planta, ejecutada en dos jornadas con cuadrilla propia.</span>
+                    </span>
+                </button>
+            </div>
+            <div class="col-md-6 col-lg-4" data-categoria="fabricacion">
+                <button type="button" class="obra" data-titulo="Bateas de acero inoxidable 316L para laboratorio" data-pasos="true"
+                        data-fotos="img/obras/bateas-1.webp,img/obras/bateas-2.webp,img/obras/bateas-3.webp,img/obras/bateas-4.webp,img/obras/bateas-5.webp"
+                        data-textos="Diseño e ingeniería en 3D|Armado del tablero de control|Fabricación e instalación de las bateas|Conexionado en el laboratorio|Batea terminada y en funcionamiento">
+                    <span class="obra-foto">
+                        <img src="img/obras/bateas-portada.webp" alt="Bateas de acero inoxidable 316L para laboratorio" loading="lazy">
+                        <span class="obra-ver"><i class="fa-regular fa-images"></i> Ver paso a paso (5)</span>
+                    </span>
+                    <span class="obra-texto">
+                        <span class="obra-etiqueta">Acero inoxidable</span>
+                        <span class="obra-titulo">Bateas de acero inoxidable 316L para laboratorio</span>
+                        <span class="obra-descripcion">Proyecto llave en mano: ingeniería, fabricación completa, tableros de control, programación y puesta en marcha.</span>
+                    </span>
+                </button>
+            </div>
+            <div class="col-md-6 col-lg-4" data-categoria="fabricacion">
+                <button type="button" class="obra" data-titulo="Plataforma metálica, portabines y mesa de trabajo" data-pasos="true"
+                        data-fotos="img/obras/estructura-1.webp,img/obras/estructura-2.webp,img/obras/estructura-3.webp,img/obras/estructura-4.webp,img/obras/estructura-5.webp"
+                        data-textos="Diseño de la plataforma en 3D|Detalle del diseño: escaleras y barandas|Instalación de bombas neumáticas|Estructura montada en planta|Plataforma terminada con portabines y mesa de trabajo">
+                    <span class="obra-foto">
+                        <img src="img/obras/estructura-portada.webp" alt="Plataforma metálica, portabines y mesa de trabajo" loading="lazy">
+                        <span class="obra-ver"><i class="fa-regular fa-images"></i> Ver paso a paso (5)</span>
+                    </span>
+                    <span class="obra-texto">
+                        <span class="obra-etiqueta">Estructuras</span>
+                        <span class="obra-titulo">Plataforma metálica, portabines y mesa de trabajo</span>
+                        <span class="obra-descripcion">Diseño y fabricación llave en mano de la estructura, con barandas y escaleras, más la instalación completa de bombas neumáticas.</span>
+                    </span>
+                </button>
+            </div>
+            <div class="col-md-6 col-lg-4" data-categoria="piping">
+                <button type="button" class="obra" data-titulo="Modificación de piping con soldadura sanitaria" data-pasos="true"
+                        data-fotos="img/obras/sanitaria-1.webp,img/obras/sanitaria-2.webp,img/obras/sanitaria-3.webp,img/obras/sanitaria-4.webp,img/obras/sanitaria-5.webp"
+                        data-textos="Soldadura sanitaria interior|Unión soldada en cañería de inoxidable|Montaje de válvulas y filtros|Línea modificada y conectada|Instalación terminada, con la planta en operación">
+                    <span class="obra-foto">
+                        <img src="img/obras/sanitaria-portada.webp" alt="Modificación de piping con soldadura sanitaria" loading="lazy">
+                        <span class="obra-ver"><i class="fa-regular fa-images"></i> Ver paso a paso (5)</span>
+                    </span>
+                    <span class="obra-texto">
+                        <span class="obra-etiqueta">Piping</span>
+                        <span class="obra-titulo">Modificación de piping con soldadura sanitaria</span>
+                        <span class="obra-descripcion">Modificación de cañerías, filtros y válvulas en acero inoxidable con soldaduras sanitarias, en una planta en operación.</span>
+                    </span>
+                </button>
+            </div>
+            <div class="col-md-6 col-lg-4" data-categoria="piping">
+                <button type="button" class="obra" data-titulo="Piping y aislaciones para chillers y calderas" data-pasos="false"
+                        data-fotos="img/obras/aislaciones-1.webp,img/obras/aislaciones-2.webp,img/obras/aislaciones-3.webp,img/obras/aislaciones-4.webp,img/obras/aislaciones-5.webp"
+                        data-textos="Colectores con aislación térmica e instrumentación|Conexión a chiller|Bajadas aisladas a equipos|Tendido de cañerías sobre soportes|Bombas y válvulas de la red">
+                    <span class="obra-foto">
+                        <img src="img/obras/aislaciones-portada.webp" alt="Piping y aislaciones para chillers y calderas" loading="lazy">
+                        <span class="obra-ver"><i class="fa-regular fa-images"></i> Ver 5 fotos</span>
+                    </span>
+                    <span class="obra-texto">
+                        <span class="obra-etiqueta">Piping</span>
+                        <span class="obra-titulo">Piping y aislaciones para chillers y calderas</span>
+                        <span class="obra-descripcion">Redes de agua caliente y agua fría con aislación térmica, conexión de chillers y calderas.</span>
+                    </span>
+                </button>
+            </div>
+            <div class="col-md-6 col-lg-4" data-categoria="civil">
+                <button type="button" class="obra" data-titulo="Reforma de oficinas" data-pasos="true"
+                        data-fotos="img/obras/oficinas-1.webp,img/obras/oficinas-2.webp,img/obras/oficinas-3.webp,img/obras/oficinas-4.webp,img/obras/oficinas-5.webp"
+                        data-textos="Retiro de revestimientos existentes|Colocación del piso nuevo|Reparación y preparación de paredes|Pintura y terminaciones|Oficina terminada">
+                    <span class="obra-foto">
+                        <img src="img/obras/oficinas-portada.webp" alt="Reforma de oficinas" loading="lazy">
+                        <span class="obra-ver"><i class="fa-regular fa-images"></i> Ver paso a paso (5)</span>
+                    </span>
+                    <span class="obra-texto">
+                        <span class="obra-etiqueta">Adecuaciones</span>
+                        <span class="obra-titulo">Reforma de oficinas</span>
+                        <span class="obra-descripcion">Renovación de oficinas dentro de planta: pisos, reparación de paredes, terminaciones y pintura.</span>
+                    </span>
+                </button>
+            </div>
+            <div class="col-md-6 col-lg-4" data-categoria="fabricacion">
+                <button type="button" class="obra" data-titulo="Skid de proceso en acero inoxidable" data-pasos="false"
+                        data-fotos="img/obras/skid-1.webp,img/obras/skid-2.webp,img/obras/skid-3.webp,img/obras/skid-4.webp"
+                        data-textos="Skid montado en planta|Tanque de acero inoxidable fabricado por PulsePro|Conexiones de proceso|Bomba e interconexión con la línea">
+                    <span class="obra-foto">
+                        <img src="img/obras/skid-portada.webp" alt="Skid de proceso en acero inoxidable" loading="lazy">
+                        <span class="obra-ver"><i class="fa-regular fa-images"></i> Ver 4 fotos</span>
+                    </span>
+                    <span class="obra-texto">
+                        <span class="obra-etiqueta">Equipos de proceso</span>
+                        <span class="obra-titulo">Skid de proceso en acero inoxidable</span>
+                        <span class="obra-descripcion">Skid llave en mano: ingeniería, fabricación en inoxidable y acero al carbono, bombas, instrumentación y montaje en planta.</span>
+                    </span>
+                </button>
+            </div>
+            <div class="col-md-6 col-lg-4" data-categoria="civil">
+                <button type="button" class="obra" data-titulo="Pisos industriales de alto tránsito" data-pasos="true"
+                        data-fotos="img/obras/pisos-1.webp,img/obras/pisos-2.webp,img/obras/pisos-3.webp,img/obras/pisos-4.webp,img/obras/pisos-5.webp"
+                        data-textos="Preparación de la superficie|Aplicación del revestimiento|Sector en proceso, delimitado y señalizado|Pasillo terminado|Nave terminada">
+                    <span class="obra-foto">
+                        <img src="img/obras/pisos-portada.webp" alt="Pisos industriales de alto tránsito" loading="lazy">
+                        <span class="obra-ver"><i class="fa-regular fa-images"></i> Ver paso a paso (5)</span>
+                    </span>
+                    <span class="obra-texto">
+                        <span class="obra-etiqueta">Obra civil</span>
+                        <span class="obra-titulo">Pisos industriales de alto tránsito</span>
+                        <span class="obra-descripcion">Preparación y ejecución llave en mano de pisos de alto tránsito en naves productivas.</span>
+                    </span>
+                </button>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Galería de fotos de cada obra (se completa desde codigo.js) -->
+<div class="modal fade galeria" id="galeria" tabindex="-1" aria-labelledby="galeria-titulo" aria-hidden="true">
+    <div class="modal-dialog modal-xl modal-dialog-centered">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h3 class="modal-title" id="galeria-titulo">Obra</h3>
+                <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal" aria-label="Cerrar"></button>
+            </div>
+            <div class="modal-body p-0">
+                <div id="galeria-carrusel" class="carousel slide">
+                    <div class="carousel-inner"></div>
+                    <button class="carousel-control-prev" type="button" data-bs-target="#galeria-carrusel" data-bs-slide="prev" aria-label="Foto anterior">
+                        <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+                    </button>
+                    <button class="carousel-control-next" type="button" data-bs-target="#galeria-carrusel" data-bs-slide="next" aria-label="Foto siguiente">
+                        <span class="carousel-control-next-icon" aria-hidden="true"></span>
+                    </button>
+                </div>
+            </div>
+            <div class="modal-footer galeria-pie">
+                <p class="galeria-leyenda" id="galeria-leyenda" aria-live="polite"></p>
+                <div class="galeria-puntos" id="galeria-puntos"></div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- Brochure (OCULTA: poner el PDF en docs/presentacion-pulsepro.pdf y borrar "hidden") -->
+<section id="brochure" class="brochure" hidden>
+    <div class="container d-flex flex-column flex-md-row align-items-md-center justify-content-between gap-3">
+        <div>
+            <h2>Conocé PulsePro en detalle</h2>
+            <p class="mb-0">Descargá nuestra presentación institucional con servicios, obras y certificaciones.</p>
+        </div>
+        <a href="docs/presentacion-pulsepro.pdf" class="boton boton-borde" download><i class="fa-solid fa-file-arrow-down"></i> Descargar PDF</a>
+    </div>
+</section>
+
+<!-- Sedes con mapa (OCULTA: poner la dirección exacta de cada sede en data-direccion y borrar "hidden") -->
+<section id="sedes" class="seccion" hidden>
+    <div class="container">
+        <p class="etiqueta">Dónde estamos</p>
+        <h2>Nuestras sedes</h2>
+
+        <div class="row g-4">
+            <div class="col-lg-4">
+                <div class="sede">
+                    <div class="sede-mapa" data-direccion="Jorge Luis Borges 2123, C1425 Ciudad Autónoma de Buenos Aires, Argentina"></div>
+                    <div class="sede-texto">
+                        <h3>Buenos Aires</h3>
+                        <p>Jorge Luis Borges 2123, CABA</p>
+                    </div>
+                </div>
+            </div>
+            <div class="col-lg-4">
+                <div class="sede">
+                    <div class="sede-mapa" data-direccion="Comodoro Rivadavia, Chubut, Argentina"></div>
+                    <div class="sede-texto">
+                        <h3>Comodoro Rivadavia</h3>
+                        <p>Calle 123, Localidad</p>
+                    </div>
+                </div>
+            </div>
+            <div class="col-lg-4">
+                <div class="sede">
+                    <div class="sede-mapa" data-direccion="Neuquén, Argentina"></div>
+                    <div class="sede-texto">
+                        <h3>Neuquén</h3>
+                        <p>Calle 123, Localidad</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Contacto -->
+<section id="contacto" class="contacto">
+    <div class="container">
+        <div class="row g-4 g-lg-5">
+            <div class="col-lg-7">
+                <h2>Solicitá tu cotización</h2>
+                <p>Contanos qué necesitás y un responsable técnico se va a comunicar con vos para armar una propuesta a medida. Si tenés planos o fotos, mencionálo en el mensaje y te pedimos que nos los envíes.</p>
+
+                <!-- Aviso de envío -->
+                <div id="aviso-formulario" class="aviso d-none" role="status" aria-live="polite"></div>
+
+                <form id="formulario" class="formulario" novalidate>
+                    <div class="row g-3">
+                        <div class="col-md-6">
+                            <label for="nombre" class="form-label">Nombre *</label>
+                            <input type="text" id="nombre" name="nombre" class="form-control" autocomplete="name" required minlength="2" maxlength="80">
+                            <div class="invalid-feedback">Contanos tu nombre.</div>
+                        </div>
+                        <div class="col-md-6">
+                            <label for="empresa" class="form-label">Empresa <span class="opcional">(opcional)</span></label>
+                            <input type="text" id="empresa" name="empresa" class="form-control" autocomplete="organization" maxlength="100">
+                        </div>
+                        <div class="col-md-6">
+                            <label for="email" class="form-label">Correo electrónico *</label>
+                            <input type="email" id="email" name="email" class="form-control" autocomplete="email" inputmode="email" required maxlength="120">
+                            <div class="invalid-feedback">Revisá el correo, parece que tiene un error.</div>
+                        </div>
+                        <div class="col-md-6">
+                            <label for="telefono" class="form-label">Teléfono <span class="opcional">(opcional)</span></label>
+                            <input type="tel" id="telefono" name="telefono" class="form-control" autocomplete="tel" inputmode="tel" maxlength="30" pattern="[0-9+()\-\s]{6,30}">
+                            <div class="invalid-feedback">Usá solo números, espacios, +, - o paréntesis.</div>
+                        </div>
+                        <div class="col-md-6">
+                            <label for="servicio" class="form-label">Servicio de interés <span class="opcional">(opcional)</span></label>
+                            <select id="servicio" name="servicio" class="form-select">
+                                <option value="">Elegí una opción</option>
+                                <option>Obras civiles industriales</option>
+                                <option>Piping y cañerías industriales</option>
+                                <option>Acero inoxidable y equipos de proceso</option>
+                                <option>Estructuras metálicas y montajes</option>
+                                <option>Ingeniería y desarrollo de proyectos</option>
+                                <option>Mantenimiento y adecuaciones de planta</option>
+                                <option>Bombas y equipos industriales</option>
+                                <option>Eléctrica y tableros</option>
+                                <option>Otro / No estoy seguro</option>
+                            </select>
+                        </div>
+                        <div class="col-md-6">
+                            <label for="zona" class="form-label">Ubicación de la obra <span class="opcional">(opcional)</span></label>
+                            <select id="zona" name="zona" class="form-select">
+                                <option value="">Elegí una opción</option>
+                                <option>CABA / GBA</option>
+                                <option>Resto de Buenos Aires</option>
+                                <option>Neuquén / Río Negro</option>
+                                <option>Chubut / Santa Cruz</option>
+                                <option>Mendoza</option>
+                                <option>Otra provincia</option>
+                            </select>
+                        </div>
+                        <div class="col-12">
+                            <label for="mensaje" class="form-label">¿Qué necesitás? *</label>
+                            <textarea id="mensaje" name="mensaje" class="form-control" rows="5" required minlength="10" maxlength="2000"></textarea>
+                            <div class="d-flex justify-content-between">
+                                <div class="invalid-feedback">Escribí tu consulta (mínimo 10 caracteres).</div>
+                                <small id="contador" class="contador ms-auto">0 / 2000</small>
+                            </div>
+                        </div>
+
+                        <!-- Trampa anti-spam: invisible para personas, los bots la completan -->
+                        <div class="trampa" aria-hidden="true">
+                            <label for="sitio_web">No completar este campo</label>
+                            <input type="text" id="sitio_web" name="_honey" tabindex="-1" autocomplete="off">
+                        </div>
+
+                        <div class="col-12">
+                            <button type="submit" class="boton" id="boton-enviar">
+                                <span class="texto-boton">Solicitar cotización</span>
+                                <span class="spinner-border spinner-border-sm d-none" aria-hidden="true"></span>
+                            </button>
+                            <!-- Aviso de privacidad (Ley 25.326) -->
+                            <p class="aviso-privacidad">Usamos tus datos solo para responder tu consulta y no los compartimos con terceros. Podés pedir que los borremos escribiendo a <a href="mailto:ingenieria@pulseprosrl.com">ingenieria@pulseprosrl.com</a>. <a href="privacidad.html" target="_blank">Política de privacidad</a>.</p>
+                        </div>
+                    </div>
+                </form>
+
+                <!-- Se muestra en lugar del formulario cuando la solicitud se envió bien (mismo tamaño) -->
+                <div id="exito-formulario" class="exito-formulario" role="status" aria-live="polite" tabindex="-1" hidden>
+                    <div class="exito-contenido">
+                        <svg class="exito-check" viewBox="0 0 52 52" aria-hidden="true">
+                            <circle cx="26" cy="26" r="24"></circle>
+                            <path d="M15 27.5l7.5 7.5 15-16"></path>
+                        </svg>
+                        <h3>¡Solicitud enviada correctamente!</h3>
+                        <p id="exito-texto">Recibimos tu pedido y te vamos a responder a la brevedad.</p>
+                        <button type="button" class="boton boton-borde" id="otra-consulta">Enviar otra solicitud</button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-lg-5">
+                <div class="datos-contacto">
+                    <div>
+                        <h3>Teléfono</h3>
+                        <span class="telefono telefono-grande">
+                            <a href="tel:+541168553410" class="copiable" data-copiar="(11) 6855-3410" title="Tocá para copiar">(11) 6855-3410 <i class="fa-regular fa-copy copiable-icono" aria-hidden="true"></i></a>
+                            <button type="button" class="telefono-mas" aria-expanded="false" aria-label="Ver número alternativo"><i class="fa-solid fa-chevron-down"></i></button>
+                            <!-- Para agregar más números alternativos, copiar la línea del <a> -->
+                            <span class="telefono-lista">
+                                <span class="telefono-lista-titulo">Número alternativo</span>
+                                <a href="tel:+541167463377" class="copiable" data-copiar="(11) 6746-3377" title="Tocá para copiar">(11) 6746-3377 <i class="fa-regular fa-copy copiable-icono" aria-hidden="true"></i></a>
+                            </span>
+                        </span>
+                    </div>
+                    <div>
+                        <h3>Ingeniería</h3>
+                        <a href="mailto:ingenieria@pulseprosrl.com" class="copiable" data-copiar="ingenieria@pulseprosrl.com" title="Tocá para copiar">ingenieria@pulseprosrl.com <i class="fa-regular fa-copy copiable-icono" aria-hidden="true"></i></a>
+                    </div>
+                    <div>
+                        <h3>Comercial</h3>
+                        <a href="mailto:comercial@pulseprosrl.com" class="copiable" data-copiar="comercial@pulseprosrl.com" title="Tocá para copiar">comercial@pulseprosrl.com <i class="fa-regular fa-copy copiable-icono" aria-hidden="true"></i></a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Trabajá con nosotros (los CV llegan a ingenieria@, el mismo mail del formulario) -->
+<section id="trabaja" class="trabaja">
+    <div class="container d-flex flex-column flex-md-row align-items-md-center justify-content-between gap-3">
+        <div>
+            <h2>Trabajá con nosotros</h2>
+            <p class="mb-0">¿Querés sumarte al equipo? Mandanos tu CV indicando tu especialidad y la sede donde te gustaría trabajar.</p>
+        </div>
+        <a href="mailto:ingenieria@pulseprosrl.com?subject=CV%20-%20Trabaj%C3%A1%20con%20nosotros" class="boton"><i class="fa-regular fa-envelope"></i> Enviar CV</a>
+    </div>
+</section>
+
+</main>
+
+<footer class="footer">
+    <div class="container d-flex flex-column flex-lg-row justify-content-between align-items-center gap-4 text-center text-lg-start">
+        <div>
+            <img src="img/logo.webp" alt="PulsePro" class="footer-logo" width="155" height="40">
+            <p class="mb-0">PulsePro Ingeniería &amp; Obras Civiles &copy; <span id="anio">2026</span></p>
+        </div>
+
+        <ul class="footer-links">
+            <li><a href="#inicio">Inicio</a></li>
+            <li><a href="#nosotros">Nosotros</a></li>
+            <li><a href="#servicios">Servicios</a></li>
+            <li><a href="#obras">Obras</a></li>
+            <li><a href="#contacto">Contacto</a></li>
+            <li><a href="#trabaja">Trabajá con nosotros</a></li>
+            <li><a href="privacidad.html">Privacidad</a></li>
+        </ul>
+
+        <div class="footer-redes">
+            <a href="https://www.linkedin.com/company/pulsepro-ingenier%C3%ADa/posts/" target="_blank" rel="noopener" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+            <a href="https://www.instagram.com/pulseproing" target="_blank" rel="noopener" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+            <a href="https://wa.me/541168553410" target="_blank" rel="noopener" aria-label="WhatsApp"><i class="fa-brands fa-whatsapp"></i></a>
+        </div>
+    </div>
+</footer>
+
+<!-- Botón para volver arriba (aparece al bajar) -->
+<button type="button" class="volver-arriba" id="volver-arriba" aria-label="Volver arriba"><i class="fa-solid fa-arrow-up"></i></button>
+
+<!-- Mensaje de bienvenida: se cierra solo a los pocos segundos, con la cruz, con Aceptar o tocando en cualquier lugar -->
+<div class="bienvenida" id="bienvenida" role="dialog" aria-modal="true" aria-labelledby="bienvenida-titulo" hidden>
+    <div class="bienvenida-caja">
+        <button type="button" class="bienvenida-cerrar" aria-label="Cerrar">&times;</button>
+        <img src="img/logo.webp" alt="PulsePro" class="bienvenida-logo" width="170" height="44">
+        <h2 id="bienvenida-titulo">¡Hola!</h2>
+        <p>Bienvenido a PulsePro Ingeniería &amp; Obras Civiles.</p>
+        <p class="bienvenida-fecha" id="bienvenida-fecha"></p>
+        <button type="button" class="boton bienvenida-aceptar">Aceptar</button>
+        <span class="bienvenida-barra" aria-hidden="true"><span></span></span>
+    </div>
+</div>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js" defer></script>
+<script src="js/codigo.js" defer></script>
+</body>
+</html>
