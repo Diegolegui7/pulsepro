@@ -861,3 +861,38 @@ a { color: inherit; text-decoration: none; }
 /* Aviso de privacidad bajo el formulario */
 .aviso-privacidad { margin: 1rem 0 0; font-size: .8rem; opacity: .75; max-width: 560px; }
 .aviso-privacidad a { color: var(--violeta-claro); text-decoration: underline; }
+
+/* ---- WhatsApp bien visible (pedido de Mateo) ---- */
+.topbar a.topbar-wsp, .topbar a.topbar-wsp:hover { color: var(--verde-wsp); }
+.boton-wsp {
+    display: inline-flex; align-items: center; gap: .45rem;
+    padding: .5rem 1.1rem; border-radius: 4px;
+    background: var(--verde-wsp); color: var(--blanco);
+    font-size: .9rem; font-weight: 700; text-transform: uppercase; text-decoration: none;
+    transition: transform .2s, box-shadow .2s, background .2s;
+}
+.boton-wsp i { font-size: 1.15rem; }
+.boton-wsp:hover { color: var(--blanco); background: #3fae3a; transform: translateY(-1px); box-shadow: 0 0 0 4px rgba(77, 194, 71, .3); }
+.wsp-flotante {
+    position: fixed; right: 20px; bottom: 20px; z-index: 1040;
+    height: 58px; min-width: 58px; padding: 0 18px 0 16px;
+    display: inline-flex; align-items: center; gap: .55rem;
+    border-radius: 999px; background: var(--verde-wsp); color: var(--blanco);
+    font-weight: 700; text-decoration: none;
+    box-shadow: 0 8px 24px rgba(0, 0, 0, .25);
+    animation: wsp-pulso 2.4s infinite;
+    transition: transform .2s, background .2s;
+}
+.wsp-flotante i { font-size: 1.9rem; }
+.wsp-flotante:hover { color: var(--blanco); background: #3fae3a; transform: scale(1.05); }
+@keyframes wsp-pulso {
+    0% { box-shadow: 0 8px 24px rgba(0,0,0,.25), 0 0 0 0 rgba(77, 194, 71, .55); }
+    70% { box-shadow: 0 8px 24px rgba(0,0,0,.25), 0 0 0 16px rgba(77, 194, 71, 0); }
+    100% { box-shadow: 0 8px 24px rgba(0,0,0,.25), 0 0 0 0 rgba(77, 194, 71, 0); }
+}
+.volver-arriba { bottom: 92px; right: 24px; }
+@media (max-width: 575.98px) {
+    .wsp-flotante { padding: 0; width: 58px; justify-content: center; }
+    .wsp-flotante-texto { display: none; }
+}
+@media (prefers-reduced-motion: reduce) { .wsp-flotante { animation: none; } }
